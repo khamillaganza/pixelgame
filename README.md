@@ -1,5 +1,6 @@
 ﻿
 **Name:**GANZA KHAMILLA
+**LIVE NETLIFY LINK**:pixelsurvivor-game.netlify.app
 **GitHub Repository:**https://github.com/khamillaganza/pixelgame.git
 ---
 
